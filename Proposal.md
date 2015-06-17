@@ -13,15 +13,20 @@ On the other hand, there have been so many local news sites and applications but
 The expected deliverables for this crowdsourcing local news platform would be a client-server system. The client will be an Android application through which people can browse and post news to the platform, while the server will be a web RESTful service that provides an interface for reading or writing news information.
 
 ## Rough Time Schedule
-**May 31st - June 13th** Setup development environment, and learn basics of Android development and Node.js web development.
+**May 31st - June 13th** 
+Setup development environment, and learn basics of Android development and Node.js web development.
 
-**June 14th - June 27th** Work on development of both client-side application and server-side web service.
+**June 14th - June 27th** 
+Work on development of both client-side application and server-side web service.
 
-**June 28th - July 11th** Finish a rough prototype to achieve the communication between client and server.
+**June 28th - July 11th** 
+Finish a rough prototype to achieve the communication between client and server.
 
-**July 12th - July 25th** Work on software testing, debugging and deploy.
+**July 12th - July 25th** 
+Work on software testing, debugging and deploy.
 
-**July 26th - Aug. 8th** Polish the application and make it ready for demo.
+**July 26th - Aug. 8th** 
+Polish the application and make it ready for demo.
 
 ## Resources
 All the resources that are needed include the tutorials of Android development and Node.js development, as well as software development tools. These can be easily obtained for free from the Internet.
