@@ -14,9 +14,13 @@ The expected deliverables for this crowdsourcing local news platform would be a 
 
 ## Rough Time Schedule
 **May 31st - June 13th** Setup development environment, and learn basics of Android development and Node.js web development.
+
 **June 14th - June 27th** Work on development of both client-side application and server-side web service.
+
 **June 28th - July 11th** Finish a rough prototype to achieve the communication between client and server.
+
 **July 12th - July 25th** Work on software testing, debugging and deploy.
+
 **July 26th - Aug. 8th** Polish the application and make it ready for demo.
 
 ## Resources
