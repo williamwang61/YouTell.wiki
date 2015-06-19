@@ -4,4 +4,5 @@
 
 ### June 14th - June 27th 
 1. Working on Android App development.
-(Continue...)
+
+## (Continue...)
