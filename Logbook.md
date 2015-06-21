@@ -8,7 +8,7 @@ _Task: setup development environment, and learn basics of Android development an
 **June 13th**: Finished setting up development environment: installed Android Studio (used for Android App development), Nodejs (used for implementation of web RESTful service), MongoDB (Non-relational database), Git (source code version control tool).
 
 ### June 14th - June 27th 
-Task: work on development of both client-side application and server-side web service.
+_Task: work on development of both client-side application and server-side web service._
 
 **June 14th**: started working on a web RESTful service based on Nodejs.
 
