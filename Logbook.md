@@ -18,7 +18,7 @@ _Task: work on development of both client-side application and server-side web s
 
 **June 18th**: created a rough UI for Android app, as is shown as follows.
 
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-1.png" alt="haha" align="middle" width="400">
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-1.png" align="middle" width="400">
 
 **June 21st**: realized connecting web RESTful service to query data and displaying them on the rough UI, as is shown as follows.
 
