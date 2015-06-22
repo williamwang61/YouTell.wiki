@@ -1,5 +1,5 @@
 ### May 31st - June 13th 
-_Task: learn basics of Android development and Node.js web development, and setup development environment._
+_Task: learn basics of Android development and Node.js web development, and set up development environment._
 
 **May 31st**: Started learning basics of Android development and Node.js web development by watching online tutorials.
 
