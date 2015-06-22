@@ -16,7 +16,7 @@ _Task: work on development of both client-side application and server-side web s
 
 **June 15th**: implemented a simple web RESTful service based on Nodejs, and started working on Android App development.
 
-**June 18th**: created a rough UI.
+**June 18th**: created a rough UI for Android app.
 
 **June 21st**: realized connecting web RESTful service to query data and displaying them on the rough UI.
 
