@@ -16,8 +16,10 @@ _Task: work on development of both client-side application and server-side web s
 
 **June 15th**: implemented a simple web RESTful service based on Nodejs, and started working on Android App development.
 
-**June 18th**: created a rough UI for Android app.
+**June 18th**: created a rough UI for Android app, as is shown as follows.
+![Rough Android UI for displaying item list (on Nexus 4 device)](https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-1.png)
 
-**June 21st**: realized connecting web RESTful service to query data and displaying them on the rough UI.
+**June 21st**: realized connecting web RESTful service to query data and displaying them on the rough UI, as is shown as follows.
+![Rough Android UI for displaying queried data from Web RESTful service (on Nexus 4 device)](https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-2.png)
 
 #### Keep updated...
