@@ -18,10 +18,12 @@ _Task: work on development of both client-side application and server-side web s
 
 **June 18th**: created a rough UI for Android app, as is shown as follows.
 
-![Rough Android UI for displaying item list (on Nexus 4 device)](https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-1.png =100x20)
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-1.png" width="480">
+
+![Rough Android UI for displaying item list (on Nexus 4 device)](https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-1.png)
 
 **June 21st**: realized connecting web RESTful service to query data and displaying them on the rough UI, as is shown as follows.
 
-![Rough Android UI for displaying queried data from Web RESTful service (on Nexus 4 device)](https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-2.png =100x20)
+![Rough Android UI for displaying queried data from Web RESTful service (on Nexus 4 device)](https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-2.png)
 
 #### Keep updated...
