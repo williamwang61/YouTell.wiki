@@ -24,4 +24,6 @@ _Task: work on development of both client-side application and server-side web s
 
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-2.png" align="middle" width="400">
 
+**June 21st**: constructed local database on mobile and implemented CRUD interfaces based on Android content provider component.
+
 #### Keep updated...
