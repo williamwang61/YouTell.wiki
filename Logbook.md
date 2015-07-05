@@ -25,7 +25,7 @@ _Task: work on development of both client-side application and server-side web s
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-2.png" align="middle" width="400">
 
 **June 21st**: constructed local database on mobile and implemented CRUD interfaces based on Android content provider component.
-
+---
 ### June 28th - July 11th
 
 **June 29th**: Used CursorLoader to asynchronously update UI when the data is changed.
