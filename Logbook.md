@@ -26,6 +26,10 @@ _Task: work on development of both client-side application and server-side web s
 
 **June 21st**: constructed local database on mobile and implemented CRUD interfaces based on Android content provider component.
 
-**July 4th**: Used CursorLoader to asynchronously update UI when the data is changed.
+**June 29th**: Used CursorLoader to asynchronously update UI when the data is changed.
+
+**July 4th**: Added the functionality of posting news. The UI is as follows:
+
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-Post-1.png" align="middle" width="400">
 
 #### Keep updated...
