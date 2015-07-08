@@ -36,4 +36,8 @@ _Task: work on development of both client-side application and server-side web s
 
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-Post-1.png" align="middle" width="400">
 
+**July 7th** Added the view for displaying the time for each post, as is shown as follows:
+
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-3.png" align="middle" width="400">
+
 #### Keep updated...
