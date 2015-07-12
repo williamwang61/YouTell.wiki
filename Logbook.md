@@ -45,6 +45,7 @@ _Task: work on development of both client-side application and server-side web s
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/5-Styling&Location.png" align="middle" width="400">
 
 ### July 12th - July 25th
+_Task: Refine functionality of Android application and deploy Nodejs RESTful Web service._
 
 **July 12th** Added the functionality of logging in/out using Facebook account. The flow is as follows:
 
