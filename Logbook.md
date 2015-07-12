@@ -18,11 +18,11 @@ _Task: work on development of both client-side application and server-side web s
 
 **June 18th**: created a rough UI for Android app, as is shown as follows.
 
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-1.png" align="middle" width="400">
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/1-FragmentList.png" align="middle" width="400">
 
 **June 21st**: realized connecting web RESTful service to query data and displaying them on the rough UI, as is shown as follows.
 
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-2.png" align="middle" width="400">
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/2-ShowServerData.png" align="middle" width="400">
 
 **June 21st**: constructed local database on mobile and implemented CRUD interfaces based on Android content provider component.
 
@@ -34,10 +34,16 @@ _Task: work on development of both client-side application and server-side web s
 
 **July 4th**: Added the functionality of posting news. The UI is as follows:
 
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-Post-1.png" align="middle" width="400">
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/4-PostActivity.png" align="middle" width="400">
 
 **July 7th** Polished the style of the UI and added the view for displaying the time for each post, as is shown as follows:
 
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/Android-UI-3.png" align="middle" width="400">
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/3-ItemStyling.png" align="middle" width="400">
+
+**July 10th** Polished the style of the UI and added the view for displaying the current location, as is shown as follows:
+
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/5-Styling&Location.png" align="middle" width="400">
+
+### July 12th - July 25th
 
 #### Keep updated...
