@@ -48,9 +48,11 @@ _Task: work on development of both client-side application and server-side web s
 
 **July 12th** Added the functionality of logging in/out using Facebook account. The flow is as follows:
 
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/6-FacebookLogin.png" align="middle" width="400">
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/7-FacebookLogin2.png" align="middle" width="400">
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/8-Logout.png" align="middle" width="400">
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/6-FacebookLogin.png" align="middle" width="400" title="Facebook login button">
+
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/7-FacebookLogin2.png" align="middle" width="400" title="UI after clicking the button shown above">
+
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/8-Logout.png" align="middle" width="400" title="Logout button in the menu">
 
 
 
