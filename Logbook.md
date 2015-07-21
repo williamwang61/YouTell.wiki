@@ -55,6 +55,8 @@ _Task: Refine functionality of Android application and deploy Nodejs RESTful Web
 
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/8-Logout.png" align="middle" width="400" title="Logout button in the menu">
 
-**July 15th** Working on deploying the Web RESTful Service
+**July 20th** Displayed users' facebook profile photo, as is shown below.
+
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/9-UserProfilePhoto.png" align="middle" width="400" title="Logout button in the menu">
 
 #### Keep updated...
