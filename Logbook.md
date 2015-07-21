@@ -57,6 +57,6 @@ _Task: Refine functionality of Android application and deploy Nodejs RESTful Web
 
 **July 20th** Displayed users' facebook profile photo, as is shown below.
 
-<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/9-UserProfilePhoto.png" align="middle" width="400" title="Logout button in the menu">
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/9-UserProfilePhoto.png" align="middle" width="400" title="Show users' facebook profile photo">
 
 #### Keep updated...
