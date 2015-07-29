@@ -59,4 +59,17 @@ _Task: Refine functionality of Android application and deploy Nodejs RESTful Web
 
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/9-UserProfilePhoto.png" align="middle" width="400" title="Show users' facebook profile photo">
 
+**July 25th** Deployed the RESTful web service to the cloud http://youtell-luckynine.rhcloud.com/
+
+
+### July 26th - July 31st
+_Task: Refine functionality of Android application and prepare for the demo._
+
+**July 27th** Added the user authentication functionality.
+
+**July 28th** Changed the dashboard styling a bit.
+
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/10-DashboardStyling.png" align="middle" width="400" title="Dashboard styling">
+
+
 #### Keep updated...
