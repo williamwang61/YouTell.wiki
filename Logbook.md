@@ -67,7 +67,7 @@ _Task: Refine functionality of Android application and prepare for the demo._
 
 **July 27th** Added the user authentication functionality based on Facebook authentication Api.
 
-**July 28th** Changed the dashboard styling a bit.
+**July 28th** Cached user profile photo to improve the performance. Changed the dashboard styling a bit.
 
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/10-DashboardStyling.png" align="middle" width="400" title="Dashboard styling">
 
