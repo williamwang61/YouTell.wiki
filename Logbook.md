@@ -65,7 +65,7 @@ _Task: Refine functionality of Android application and deploy Nodejs RESTful Web
 ### July 26th - July 31st
 _Task: Refine functionality of Android application and prepare for the demo._
 
-**July 27th** Added the user authentication functionality.
+**July 27th** Added the user authentication functionality based on Facebook authentication Api.
 
 **July 28th** Changed the dashboard styling a bit.
 
