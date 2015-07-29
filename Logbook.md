@@ -71,5 +71,8 @@ _Task: Refine functionality of Android application and prepare for the demo._
 
 <img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/10-DashboardStyling.png" align="middle" width="400" title="Dashboard styling">
 
+**July 29th** Added https support. https://youtell-luckynine.rhcloud.com/
+
+
 
 #### Keep updated...
