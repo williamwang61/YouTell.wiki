@@ -73,6 +73,8 @@ _Task: Refine functionality of Android application and prepare for the demo._
 
 **July 29th** Added https support. https://youtell-luckynine.rhcloud.com/
 
+**July 30th** Designed and created icon for the app. 
 
+<img src="https://github.com/williamwang61/YouTell/blob/master/LogBook/11-Icon.png" align="middle" width="400" title="App Icon">
 
-#### Keep updated...
+**July 31st** Demo
